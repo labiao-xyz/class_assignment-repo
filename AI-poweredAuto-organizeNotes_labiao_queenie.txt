@@ -1,0 +1,6 @@
+User Story:
+As a daily notes taker,
+I want AI to analyze my messy notes and automatically
+suggest tags, categories, and a clean layout,
+so that I can quickly turn  my notes into organized,
+actionable information without doing manual formatting.
